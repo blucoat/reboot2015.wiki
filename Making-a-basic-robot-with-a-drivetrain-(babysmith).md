@@ -153,6 +153,9 @@ If the left and right are switched, you may need to switch either the port numbe
 
 If you've gotten this far, congratulations, you have a working drivetrain!
 
+# Feedback
+If anything in this tutorial doesn't work, you you found it hard to follow, please contact James or Yaseen so we can improve it.
+
 # Further reading
 (TODO) tutorial on QuickCommands
 (TODO) tutorial on RobotInspector
