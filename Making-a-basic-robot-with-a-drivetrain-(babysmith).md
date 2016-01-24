@@ -140,7 +140,7 @@ Now we have a working command.  The last thing to do is to make it run as the de
     }
 
 # Testing
-At this point, the code should be able to compile cleanly and deploy to the robot.  Make sure to put the robot on blocks before running it.  Check that the speed controllers are plugged into PWM 0 and 1, and the joysticks are mapped to 0 and 1 in the driver station.
+At this point, the code should be able to compile cleanly and deploy to the robot.  **Make sure to put the robot on blocks before running it.**  Check that the speed controllers are plugged into PWM 0 and 1, and the joysticks are mapped to 0 and 1 in the driver station.
 
 When you try driving the robot, if one or both of the sides turn backwards, then you likely need to invert it.  You can invert one of the sides by adding the following in the constructor for `DriveSubsystem`:
 
