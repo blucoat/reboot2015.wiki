@@ -157,7 +157,7 @@ If you've gotten this far, congratulations, you have a working drivetrain!
 If anything in this tutorial doesn't work, you you found it hard to follow, please contact James or Yaseen so we can improve it.
 
 # Further reading
-(TODO) tutorial on QuickCommands
-(TODO) tutorial on RobotInspector
-(TODO) tutorial on adding other subsystems and commands
-(TODO) wiki articles for reference on each of the topics mentioned
+* [Tutorial on QuickCommands](https://github.com/blucoat/reboot2015/wiki/Using-a-QuickCommand-to-simplify-commands)
+* (TODO) tutorial on RobotInspector
+* (TODO) tutorial on adding other subsystems and commands
+* (TODO) wiki articles for reference on each of the topics mentioned
