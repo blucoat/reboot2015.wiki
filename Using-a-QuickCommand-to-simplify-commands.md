@@ -67,6 +67,6 @@ And that's it!  Just a single-line method, instead of a whole class with six met
 Rewrite the `userTankDriveCmd` method so that it takes two `Joystick` parameters, `left` and `right`, and uses those for driving.
 
 # Further reading
-* (TODO) more aobut the QuickCommand class
+* (TODO) more about the QuickCommand class
 * (TODO) passing parameters
 * (TODO) oneShot vs. continuous
