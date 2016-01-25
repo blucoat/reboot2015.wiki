@@ -1,5 +1,5 @@
 # Introduction
-In the previous tutorial [previous tutorial](https://github.com/blucoat/reboot2015/wiki/Making-a-basic-robot-with-a-drivetrain-%28babysmith%29), we saw how to make a UserTankDrive command to drive the robot.  Although the command was effectively one line of "real code", we had to make a separate class and implement five methods, plus a constructor.  Not only is this time-consuming, it makes the code seem more complicated than it actually is, and means it's harder for us to quickly try out new ideas.  Enter `QuickCommand`: a class that makes one-liners really one line, so you can focus on the interesting stuff.
+In the [previous tutorial](https://github.com/blucoat/reboot2015/wiki/Making-a-basic-robot-with-a-drivetrain-%28babysmith%29), we saw how to make a UserTankDrive command to drive the robot.  Although the command was effectively one line of "real code", we had to make a separate class and implement five methods, plus a constructor.  Not only is this time-consuming, it makes the code seem more complicated than it actually is, and means it's harder for us to quickly try out new ideas.  Enter `QuickCommand`: a class that makes one-liners really one line, so you can focus on the interesting stuff.
 
 # Getting the QuickCommand class
 We need to work on packaging the classes into a jar or something.  For now just copy the class from this repo.
@@ -67,6 +67,6 @@ And that's it!  Just a single-line method, instead of a whole class with six met
 Rewrite the `userTankDriveCmd` method so that it takes two `Joystick` parameters, `left` and `right`, and uses those for driving.
 
 # Further reading
-(TODO) more aobut the QuickCommand class
-(TODO) passing parameters
-(TODO) oneShot vs. continuous
+* (TODO) more aobut the QuickCommand class
+* (TODO) passing parameters
+* (TODO) oneShot vs. continuous
